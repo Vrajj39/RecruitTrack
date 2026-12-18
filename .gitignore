@@ -1,0 +1,27 @@
+
+# Environment and sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Uploaded candidate resumes and documents
+/uploads/resumes/*
+!/uploads/resumes/.htaccess
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependencies (if added in future)
+/vendor/
+/node_modules/
+
+# Local database credentials
+/config/database.php
